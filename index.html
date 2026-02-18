@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subida de Imágenes a Cloudinary</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sube una Imagen a Cloudinary</h1>
+        
+        <input type="file" id="fileInput" accept="image/*">
+        <img id="preview" alt="Previsualización de la imagen" class="preview">
+        
+        <button id="uploadButton">Subir</button>
+        
+        <div id="loading" class="status">Subiendo...</div>
+        <div id="error" class="status error"></div>
+        
+        <img id="uploaded" alt="Imagen subida exitosamente" class="uploaded">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
